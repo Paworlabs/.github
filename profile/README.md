@@ -1,9 +1,9 @@
-<img src="images/banner.png" alt="Paworlai: AI &amp; software, built together worldwide." width="100%">
+<img src="images/banner.png" alt="Paworlabs: AI &amp; software, built together worldwide." width="100%">
 
 <div align="center">
 <br>
 
-**Paworlai** is **paw** + **world** + **AI**: a team spread around the world, building AI and software together.
+**Paworlabs** is **paw** + **world** + **labs**: a team spread around the world, building AI and software together.
 
 </div>
 
